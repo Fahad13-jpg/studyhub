@@ -7,6 +7,8 @@ The initial version was built as StudyHub in six hours at COMBITS 2025 and finis
 - Live website: https://studyhub-fahad.vercel.app/
 - Repository: https://github.com/Fahad13-jpg/studyhub
 
+![Folio Commons landing page](screenshots/home.png)
+
 ## Quick start
 
 From the repository root:
